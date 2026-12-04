@@ -45,8 +45,6 @@ public class _1128 {
                 setA.add(temp2);
             }
         }
-
-
         return count+1;
     }
 }
